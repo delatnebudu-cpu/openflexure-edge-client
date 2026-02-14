@@ -1,0 +1,10 @@
+{
+  "device_id": "rpi001",
+  "mqtt_broker": "your-server.com",
+  "mqtt_port": 1883,
+  "model_path": "/home/pi/models/yolov8_blood_cells.tflite",
+  "capture_interval": 5,
+  "confidence_threshold": 0.5,
+  "image_width": 640,
+  "image_height": 640
+}

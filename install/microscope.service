@@ -1,0 +1,20 @@
+[Unit]
+Description=OpenFlexure Microscope Edge Client
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/openflexure-edge-client
+ExecStart=/usr/bin/python3 /home/pi/openflexure-edge-client/microscope_client.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+# Environment
+Environment="PYTHONUNBUFFERED=1"
+
+[Install]
+WantedBy=multi-user.target
